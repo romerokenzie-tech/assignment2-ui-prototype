@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>FIU Shirt Order Form</title>
+<style>
+body {font-family: Arial; background:#f4f4f4; padding:20px;}
+.container {background:white; padding:20px; border-radius:8px; max-width:700px; margin:auto;}
+h1 {color:#081e3f;}
+.section {margin-bottom:20px;}
+label {display:block; margin-top:8px;}
+button {margin-top:10px; padding:10px;}
+.total {font-size:18px; font-weight:bold; margin-top:10px;}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>FIU Code Guru Shirt Order</h1>
+
+<div class="section">
+<h3>Customer Information</h3>
+<label>Name</label><input type="text">
+<label>Address</label><input type="text">
+<label>City</label><input type="text">
+<label>State</label><input type="text">
+<label>Zip</label><input type="text">
+<label>Phone</label><input type="text">
+<label>Email</label><input type="text">
+</div>
+
+<div class="section">
+<h3>Payment Method</h3>
+<label><input type="radio" name="payment"> Credit Card</label>
+<label><input type="radio" name="payment"> PayPal</label>
+<label><input type="radio" name="payment"> Check</label>
+</div>
+
+<div class="section">
+<h3>Shirt Options</h3>
+<label>Type</label>
+<select>
+<option>Short Sleeve</option>
+<option>Long Sleeve</option>
+<option>Sleeveless</option>
+</select>
+
+<label>Color</label>
+<select>
+<option>White</option>
+<option>Blue</option>
+<option>Black</option>
+</select>
+
+<label>Size</label>
+<select>
+<option>Small</option>
+<option>Medium</option>
+<option>Large</option>
+<option>Extra Large</option>
+</select>
+
+<label>Quantity</label><input type="number" value="1">
+</div>
+
+<div class="section">
+<h3>Delivery Options</h3>
+<label><input type="radio" name="delivery"> Pick Up</label>
+<label><input type="radio" name="delivery"> Ship to Customer</label>
+<label><input type="checkbox"> Express Shipping</label>
+</div>
+
+<div class="total">Total Cost: $10</div>
+
+<button>Place Order</button>
+<button>Clear Form</button>
+<button>Cancel / Exit</button>
+
+</div>
+</body>
+</html>
